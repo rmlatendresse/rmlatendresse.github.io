@@ -17,7 +17,7 @@ I am taking college courses to possibly move up in Certainteed. It could bring m
 
 I am a parent to two children whose names and genders will not be mentioned for privacy purposes. Being a full-time worker, part-time student and a full-time father is difficult to manage my time. 
 
-### Activities
+<h3>Activities</h3>
 
 <ul>
   <li>
