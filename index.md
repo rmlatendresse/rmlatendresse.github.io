@@ -2,12 +2,6 @@
 <p align="center">
 <img width="30%" height="30%" alt="image0 (1)" src="https://github.com/user-attachments/assets/baf5d6bf-b156-4f4a-bc18-435831fc8e51" />
 
-<style>
-  body {
-    light blue: #e6f2ff;
-  }
-</style>
-
 <h1 align="center">Boozhoo, Ryan indizhinikaaz </h1>
   
   <p align="center" strong>Certainteed Employee * College Student * Parent
