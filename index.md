@@ -7,7 +7,8 @@
   <p align="center" strong>Certainteed Employee * College Student * Parent
 </p>
 
-<p align="center"> Team Lead &nbsp;|&nbsp; Business Administration &nbsp;|&nbsp; Two Children </p>
+<p align="center"> Team Lead &nbsp;|&nbsp; Business Administration &nbsp;|&nbsp; Two Children
+</p>
 
 ### About Me
 
