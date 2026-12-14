@@ -15,11 +15,11 @@
 </p>
 
 <h3>About Me</h3>
-Hi, I'm Ryan LaTendresse. I am a Team Lead at Certainteed. I manage all of the equipment in the fabrication portion of the plant. I started out on the Finishing Line, which operates wrappers and a labeler. After two years of working on the Finishing Line, I moved to Take-Off Driver. I operated a forklift truck to put away all the finished products. This position lasted for a little over a year before taking the Team Lead position. I work 12-hour swing shifts and only work half of the month without overtime. 
+<p>Hi, I'm Ryan LaTendresse. I am a Team Lead at Certainteed. I manage all of the equipment in the fabrication portion of the plant. I started out on the Finishing Line, which operates wrappers and a labeler. After two years of working on the Finishing Line, I moved to Take-Off Driver. I operated a forklift truck to put away all the finished products. This position lasted for a little over a year before taking the Team Lead position. I work 12-hour swing shifts and only work half of the month without overtime.</p>
 
-I am taking college courses to possibly move up in Certainteed. It could bring me an office job or even a job to work at home. I hope to graduate with an Associates degree in Business Administration. 
+<p>I am taking college courses to possibly move up in Certainteed. It could bring me an office job or even a job to work at home. I hope to graduate with an Associates degree in Business Administration.</p> 
 
-I am a parent to two children whose names and genders will not be mentioned for privacy purposes. Being a full-time worker, part-time student and a full-time father is difficult to manage my time. 
+<p>I am a parent to two children whose names and genders will not be mentioned for privacy purposes. Being a full-time worker, part-time student and a full-time father is difficult to manage my time.</p>
 
 <h3>Activities</h3>
 
