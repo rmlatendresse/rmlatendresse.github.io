@@ -51,3 +51,6 @@ I am a parent to two children whose names and genders will not be mentioned for 
 <p align="center">
 <sub>“We will figure it out, we always do." - Ryan LaTendresse</sub>
 </p>
+
+<h3>Contact Me</h3>
+ryanlat32@gmail.com
