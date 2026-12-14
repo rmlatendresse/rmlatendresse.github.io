@@ -45,7 +45,6 @@ I am a parent to two children whose names and genders will not be mentioned for 
       I was All Conference in Basketball my junior year in high school. While I may not have been successful in my first stint of college, I did attend Michigan Technological University. I have moved up in every job I have ever had. This is something I take pride in myself for doing. 
     </p>
   </li>
-</ul>
 <p align="center">
 <em>“If you can't outplay them, outwork them.” - Ben Hogan</em>
 </p>
