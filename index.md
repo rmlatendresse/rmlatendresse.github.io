@@ -11,7 +11,7 @@
   <p align="center" strong>Certainteed Employee * College Student * Parent
 </p>
 
-<p align="center"> Team Lead &nbsp;|&nbsp; Business Administration &nbsp;|&nbsp; Two Children
+<p align="center"> Team Lead * Business Administration * Two Children
 </p>
 
 <h3>About Me</h3>
